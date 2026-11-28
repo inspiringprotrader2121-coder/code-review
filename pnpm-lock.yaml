@@ -34,8 +34,8 @@ importers:
         specifier: workspace:*
         version: link:../server
       dotenv:
-        specifier: ^16.5.0
-        version: 16.6.1
+        specifier: ^18.0.10
+        version: 18.0.10
     devDependencies:
       '@types/node':
         specifier: ^22.15.21
@@ -102,8 +102,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/tenants
       dotenv:
-        specifier: ^16.5.0
-        version: 16.6.1
+        specifier: ^18.0.10
+        version: 18.0.10
       hono:
         specifier: ^4.7.11
         version: 4.12.27
@@ -730,9 +730,10 @@ packages:
   dijkstrajs@1.0.3:
     resolution: {integrity: sha512-qiSlmBq9+BCdCA/L46dw8Uy93mloxsPSbwnm5yrKn2vMPiy8KyAskTF6zuV/j5BMsmOGZDPs7KjU+mjb670kfA==}
 
-  dotenv@16.6.1:
-    resolution: {integrity: sha512-uBq4egWHTcTt33a72vpSG0z3HnPuIl6NqYcTrKEg2azoEyl2hpW0zqlxysq2pK9HlDIHyHyakeYaYnSAwd8bow==}
+  dotenv@18.0.10:
+    resolution: {integrity: sha512-89FAA1xchzK2mxVWdr5F/0rldwiueXs6zJM86rO66EzekR1iBdiXRthyG+m5GvkJaFH3C2LESzamTkgndmLT2A==}
     engines: {node: '>=12'}
+    hasBin: true
 
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
@@ -1340,7 +1341,7 @@ snapshots:
 
   dijkstrajs@1.0.3: {}
 
-  dotenv@16.6.1: {}
+  dotenv@18.0.10: {}
 
   emoji-regex@8.0.0: {}
 
