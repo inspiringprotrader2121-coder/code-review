@@ -31,7 +31,7 @@
     "@orvex-review/rules": "workspace:*",
     "@orvex-review/store": "workspace:*",
     "@orvex-review/tenants": "workspace:*",
-    "dotenv": "^16.5.0",
+    "dotenv": "^18.0.10",
     "hono": "^4.7.11",
     "qrcode": "^1.5.4"
   },
